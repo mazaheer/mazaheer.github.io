@@ -49,3 +49,7 @@ Some recreational math problems
 Mathematics in movies
 - John Nash on [Riemann zeta function](https://www.youtube.com/watch?v=w6QgOU65ZDs) (A Beautiful Mind)
 - [Snake's lemma](https://www.youtube.com/watch?v=aXBNPjrvx-I) (It's My Turn)
+
+Useful links
+- [Number Theory Web](http://www.numbertheory.org); contains a plethora of resources about number theory
+- [Math Meetings](https://mathmeetings.net/); a listing of upcoming math conferences/workshops
