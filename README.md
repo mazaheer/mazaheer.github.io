@@ -1,3 +1,12 @@
+<style>
+.markdown-body ul,
+.markdown-body ol {
+    padding-left: 0;
+    margin-left: 0;
+    list-style-position: outside;
+}
+</style>
+
 <img src="Atif.jpeg" alt="M. Atif Zaheer" width="180" style="float:right; margin: 0 0 18px 24px;" />
 
 Welcome!  
