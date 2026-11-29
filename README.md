@@ -44,6 +44,7 @@ Some recreational math problems
 - [100 prisoners problems](https://en.wikipedia.org/wiki/100_prisoners_problem)
 - [Ant on a stretching rubber robe](https://en.wikipedia.org/wiki/Ant_on_a_rubber_rope)
 - [Lazy caterer's sequence](https://en.wikipedia.org/wiki/Lazy_caterer's_sequence)
+- [Langton's ant](https://www.youtube.com/watch?v=NWBToaXK5T0)
 
 Mathematics in movies
 - John Nash on [Riemann zeta function](https://www.youtube.com/watch?v=w6QgOU65ZDs) (A Beautiful Mind)
