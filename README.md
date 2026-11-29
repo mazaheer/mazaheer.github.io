@@ -10,7 +10,7 @@
 <img src="Atif.jpeg" alt="M. Atif Zaheer" width="180" style="float:right; margin: 0 0 18px 24px;" />
 
 Welcome!  
-I am a third-year Ph.D. student in mathematics at [Penn State University](https://science.psu.edu/math), working with [Amita Malik](https://sites.math.rutgers.edu/~am2365/). My master's thesis supervisor was [Emanuel Carneiro](https://sites.google.com/view/emanuelcarneiro/home).
+I am a third-year Ph.D. student in mathematics at [Penn State University](https://science.psu.edu/math), working with [Amita Malik](https://sites.math.rutgers.edu/~am2365/). My master's thesis was supervised by [Emanuel Carneiro](https://sites.google.com/view/emanuelcarneiro/home).
 
 [Curriculum Vitae](CV-Atif.pdf)
 
