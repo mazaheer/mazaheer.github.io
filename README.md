@@ -26,6 +26,7 @@ My research interests lie in analytic number theory, particularly in the theory 
 
 
 
+
 ## Conferences and Workshops Attended
 
 - [PANTS XLI](https://sites.google.com/view/pants-xli-gt/home), Georgia Tech, October 2026
@@ -44,3 +45,6 @@ Some recreational math problems
 - [Ant on a stretching rubber robe](https://en.wikipedia.org/wiki/Ant_on_a_rubber_rope)
 - [Lazy caterer's sequence](https://en.wikipedia.org/wiki/Lazy_caterer's_sequence)
 
+Mathematics in movies
+- John Nash on [Riemann zeta function](https://www.youtube.com/watch?v=w6QgOU65ZDs) (A Beautiful Mind)
+- [Snake's lemma](https://www.youtube.com/watch?v=aXBNPjrvx-I) (It's My Turn)
