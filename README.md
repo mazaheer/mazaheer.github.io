@@ -38,6 +38,8 @@ My research interests lie in analytic number theory, particularly in the theory 
 
 ## Other
 
+Some recreational math problems
+
 - [100 prisoners problems](https://en.wikipedia.org/wiki/100_prisoners_problem)
 - [Ant on a stretching rubber robe](https://en.wikipedia.org/wiki/Ant_on_a_rubber_rope)
 - [Lazy caterer's sequence](https://en.wikipedia.org/wiki/Lazy_caterer's_sequence)
