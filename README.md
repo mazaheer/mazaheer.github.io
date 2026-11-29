@@ -9,9 +9,9 @@
 
 <img src="Atif.jpeg" alt="M. Atif Zaheer" width="180" style="float:right; margin: 0 0 18px 24px;" />
 
-417 McAllister Building \\
-Department of Mathematics \\
-Penn State University \\
+417 McAllister Building  
+Department of Mathematics  
+Penn State University   
 Email: mvz5421[at]psu[dot]edu
 
 Welcome!  
