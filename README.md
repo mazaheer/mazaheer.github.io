@@ -12,7 +12,7 @@
 Welcome!  
 I am a third-year Ph.D. student in mathematics at [Penn State University](https://science.psu.edu/math), working with [Amita Malik](https://sites.math.rutgers.edu/~am2365/). My master's thesis was supervised by [Emanuel Carneiro](https://sites.google.com/view/emanuelcarneiro/home).
 
-[Curriculum Vitae](CV-Atif.pdf)
+[Curriculum Vitae](CV.pdf)
 
 ## Research
 
