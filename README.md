@@ -30,7 +30,7 @@ My research interests lie in analytic number theory, particularly in the theory 
 
 - [PANTS XLI](https://sites.google.com/view/pants-xli-gt/home), Georgia Tech, October 2026
 - [ANTeater'26](https://sites.google.com/view/anteater-26/home), University of California, Irvine, August 2026
-- [Arithmetic Geometry at UNT 2](https://sites.google.com/view/arithmeticgeometryatunt2/home), August 2026
+- [Arithmetic Geometry at UNT 2](https://sites.google.com/view/arithmeticgeometryatunt2/home), University of North Texas, August 2026
 - [International Congress of Mathematicians](https://www.icm2026.org/), Philadelphia, July 2026
 - [Universal Statistics in Number Theory](https://www.simonsfoundation.org/event/mps-conference-on-universal-statistics-in-number-theory/), Simons Foundation, New York, September 2025
 - [MAGNTS](https://www.magnts.org/year/2025), Ohio State University, March 2025
