@@ -16,20 +16,12 @@ I am a third-year Ph.D. student in mathematics at [Penn State University](https:
 
 ## Research
 
-My research interests lie in analytic number theory, particularly the Riemann zeta function, L-functions, the distribution of primes, and arithmetic statistics.
+My research interests lie in analytic number theory, particularly in the theory of Riemann zeta function and more generally L-functions. I am also interested in arithmetic statistics.
 
-[Research page](research.html)
 
-## Teaching
 
-- Fall 2026: MATH 41, Penn State University.
-- Fall 2025: MATH 26, Penn State University.
 
-## Thesis
-
-- *Montgomery's Pair Correlation Conjecture*, Master's thesis, LUMS, 2024.
-
-## Conferences and Workshops
+## Conferences and Workshops Attended
 
 - [PANTS XLI](https://sites.google.com/view/pants-xli-gt/home), Georgia Tech, 2026.
 - [ANTeater'26](https://sites.google.com/view/anteater-26/home), University of California, Irvine, August 2026.
@@ -39,10 +31,3 @@ My research interests lie in analytic number theory, particularly the Riemann ze
 - [MAGNTS](https://www.magnts.org/year/2025), Ohio State University, March 2025.
 - [The Legacy of John Tate, and Beyond](https://www.math.harvard.edu/event/the-legacy-of-john-tate-and-beyond/), Harvard University, March 2025.
 
-## Mathematical Notes
-
-[Notes](notes.html)
-
-## Miscellaneous
-
-[Miscellaneous](miscellaneous.html) · [Gallery](gallery.html)
