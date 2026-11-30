@@ -7,9 +7,6 @@
 }
 </style>
 
-[Home](/) | [Research](/research.html) | [Teaching](/teaching.html) | [Notes](/notes.html) | [Other](/other.html)
-
---
 
 <img src="Atif.jpeg" alt="M. Atif Zaheer" width="180" style="float:right; margin: 0 0 18px 24px;" />
 
