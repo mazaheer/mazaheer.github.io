@@ -54,3 +54,5 @@ Mathematics in movies
 Useful links
 - [Number Theory Web](http://www.numbertheory.org); contains a plethora of resources about number theory
 - [Math Meetings](https://mathmeetings.net/); a listing of upcoming math conferences/workshops
+
+[Number theory resources](nt_res.html)
