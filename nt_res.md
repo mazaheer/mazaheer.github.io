@@ -11,4 +11,5 @@ title: Number theory resources
 - [Notes](https://kskedlaya.org/ant/book-analytic-nt.html) on analytic number theory by Kiran Kedlaya
 - [YouTube playlist](https://www.youtube.com/playlist?list=PLs6rMe3K87LEVQWfVmFoBUZaxCH4RLbEv) on analytic number theory by Alex Kontorovich
 - [YouTube playlist](https://www.youtube.com/playlist?list=PLTcPERDxgHxm7TzJ9W92S-l5pGRuhZz10) on various topics in analytic number theory, particularly Riemann zeta function
+- [Lectures](https://www.math.utoledo.edu/~codenth/Spring_13/3200/NT-books/Lectures_on_the_Riemann_Zeta_Function-Chandrasekharan.pdf) on the Riemann zeta function by K. Chandrasekharan
 
